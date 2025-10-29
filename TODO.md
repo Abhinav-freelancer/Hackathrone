@@ -1,0 +1,5 @@
+- [x] Rewrite README.md to remove Lovable branding
+- [x] Remove lovable-tagger from vite.config.ts
+- [x] Remove lovable-tagger from package.json
+- [x] Update index.html to remove lovable.dev images
+- [x] Run npm install to update package-lock.json
